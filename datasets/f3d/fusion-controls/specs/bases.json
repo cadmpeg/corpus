@@ -1,0 +1,1705 @@
+{
+ "empty": {
+  "model": "New empty design",
+  "volume_mm3": 0,
+  "steps": []
+ },
+ "block": {
+  "model": "Body `Base`: x 0..40, y 0..30, z 0..10",
+  "volume_mm3": 12000,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           30
+          ],
+          [
+           0,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           30
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         20.0,
+         15.0
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "holed": {
+  "model": "`block` with a hole of diameter 10 through at (20, 15)",
+  "volume_mm3": 11214.6018,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           30
+          ],
+          [
+           0,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           30
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         20.0,
+         15.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": {
+        "face": {
+         "at": [
+          20,
+          15,
+          10
+         ],
+         "n": [
+          0,
+          0,
+          1
+         ]
+        }
+       },
+       "curves": [
+        {
+         "circle": {
+          "c": [
+           20,
+           15
+          ],
+          "r": 5
+         }
+        }
+       ]
+      }
+     ],
+     "operation": "CutFeatureOperation",
+     "extent": {
+      "type": "through_all",
+      "direction": "NegativeExtentDirection"
+     }
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS2",
+        "at": [
+         20,
+         15
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "cyl": {
+  "model": "Body `Base`: cylinder of radius 10 about Z, z 0..20",
+  "volume_mm3": 6283.1853,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "circle": {
+          "c": [
+           0,
+           0
+          ],
+          "r": 10
+         }
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         0,
+         0
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "lblock": {
+  "model": "Body `Base`: L outline (0,0) (40,0) (40,20) (20,20) (20,40) (0,40), z 0..20",
+  "volume_mm3": 24000,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           20
+          ],
+          [
+           20,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           20
+          ],
+          [
+           20,
+           40
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           40
+          ],
+          [
+           0,
+           40
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           40
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         10,
+         10
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "boxes2": {
+  "model": "Overlapping bodies `T`: x, y -20..20, z 0..10, and `B`: x, y -10..10, z 0..20",
+  "volume_mm3": 24000,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           -20,
+           -20
+          ],
+          [
+           20,
+           -20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           -20
+          ],
+          [
+           20,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           20
+          ],
+          [
+           -20,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           -20,
+           20
+          ],
+          [
+           -20,
+           -20
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "T"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         0.0,
+         0.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           -10,
+           -10
+          ],
+          [
+           10,
+           -10
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           10,
+           -10
+          ],
+          [
+           10,
+           10
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           10,
+           10
+          ],
+          [
+           -10,
+           10
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           -10,
+           10
+          ],
+          [
+           -10,
+           -10
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "B"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS2",
+        "at": [
+         0.0,
+         0.0
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "pair": {
+  "model": "Separate bodies `P1`: x 0..20, and `P2`: x 30..50; both y 0..20, z 0..10",
+  "volume_mm3": 8000,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           20,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           0
+          ],
+          [
+           20,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           20,
+           20
+          ],
+          [
+           0,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           20
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "P1"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         10.0,
+         10.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           30,
+           0
+          ],
+          [
+           50,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           50,
+           0
+          ],
+          [
+           50,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           50,
+           20
+          ],
+          [
+           30,
+           20
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           30,
+           20
+          ],
+          [
+           30,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "P2"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS2",
+        "at": [
+         40.0,
+         10.0
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "plate": {
+  "model": "Body `Base`: x, y 0..80, z 0..5, with a hole of diameter 4 through at (10, 10) (step `BF2`, the pattern seed)",
+  "volume_mm3": 31937.1681,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           80,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           80,
+           0
+          ],
+          [
+           80,
+           80
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           80,
+           80
+          ],
+          [
+           0,
+           80
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           80
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 5,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         40.0,
+         40.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": {
+        "face": {
+         "at": [
+          40,
+          40,
+          5
+         ],
+         "n": [
+          0,
+          0,
+          1
+         ]
+        }
+       },
+       "curves": [
+        {
+         "circle": {
+          "c": [
+           10,
+           10
+          ],
+          "r": 2
+         }
+        }
+       ]
+      }
+     ],
+     "operation": "CutFeatureOperation",
+     "extent": {
+      "type": "through_all",
+      "direction": "NegativeExtentDirection"
+     }
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS2",
+        "at": [
+         10,
+         10
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "tray": {
+  "model": "Body `Base`: x 0..40, y 0..30, z 0..20, with a pocket x 3..37, y 3..27, z 3..20",
+  "volume_mm3": 10128,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           30
+          ],
+          [
+           0,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           30
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         20.0,
+         15.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": {
+        "face": {
+         "at": [
+          20,
+          15,
+          20
+         ],
+         "n": [
+          0,
+          0,
+          1
+         ]
+        }
+       },
+       "curves": [
+        {
+         "line": [
+          [
+           3,
+           3
+          ],
+          [
+           37,
+           3
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           37,
+           3
+          ],
+          [
+           37,
+           27
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           37,
+           27
+          ],
+          [
+           3,
+           27
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           3,
+           27
+          ],
+          [
+           3,
+           3
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "CutFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": -17,
+      "direction": "PositiveExtentDirection"
+     }
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS2",
+        "at": [
+         20,
+         15
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "bracket": {
+  "model": "Body `Base`: floor x 0..40, z 0..5 and wall x 0..5, z 5..30, both y 0..30",
+  "volume_mm3": 9750,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XZ",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           -5
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           -5
+          ],
+          [
+           5,
+           -5
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           5,
+           -5
+          ],
+          [
+           5,
+           -30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           5,
+           -30
+          ],
+          [
+           0,
+           -30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           -30
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 30,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         20,
+         -2
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "surf": {
+  "model": "Surface body `S1`: plane y = 0, x 0..40, z 0..20",
+  "volume_mm3": 0,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ],
+         "name": "a"
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S1"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "open_profile": [
+        "BS1.a"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "surfx": {
+  "model": "Surface bodies `S1`: plane y = 0, x 0..40, z 0..20, and `S2`: plane x = 20, y -10..10, z 0..20",
+  "volume_mm3": 0,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ],
+         "name": "a"
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S1"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "open_profile": [
+        "BS1.a"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           20,
+           -10
+          ],
+          [
+           20,
+           10
+          ]
+         ],
+         "name": "a"
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S2"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "open_profile": [
+        "BS2.a"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "surfl": {
+  "model": "Surface bodies `S1`: plane y = 0, x 0..40, z 0..20, and `S2`: plane x = 40, y 0..30, z 0..20; they share the edge x = 40, y = 0",
+  "volume_mm3": 0,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ],
+         "name": "a"
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S1"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "open_profile": [
+        "BS1.a"
+       ]
+      }
+     ]
+    }
+   },
+   {
+    "id": "BF2",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS2",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           30
+          ]
+         ],
+         "name": "a"
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 20,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S2"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "open_profile": [
+        "BS2.a"
+       ]
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "surfbox": {
+  "model": "Surface body `S1`: the four side faces of x 0..40, y 0..30, z 0..10, open at top and bottom",
+  "volume_mm3": 0,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           40,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           0
+          ],
+          [
+           40,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           40,
+           30
+          ],
+          [
+           0,
+           30
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           30
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 10,
+      "direction": "PositiveExtentDirection"
+     },
+     "solid": false,
+     "body_names": [
+      "S1"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         20,
+         15
+        ]
+       }
+      }
+     ]
+    }
+   }
+  ]
+ },
+ "assy": {
+  "model": "Component `A` (`A:1` at the origin, body `ABody` 40 x 30 x 10) and component `B` (`B:1` at (50, 0, 0), body `BBody` 10 x 10 x 10)",
+  "volume_mm3": 13000,
+  "steps": [
+   {
+    "id": "CA",
+    "recipe": "component",
+    "params": {
+     "name": "A",
+     "at": [
+      0,
+      0,
+      0
+     ],
+     "body": [
+      40,
+      30,
+      10
+     ]
+    },
+    "refs": {}
+   },
+   {
+    "id": "CB",
+    "recipe": "component",
+    "params": {
+     "name": "B",
+     "at": [
+      50,
+      0,
+      0
+     ],
+     "body": [
+      10,
+      10,
+      10
+     ]
+    },
+    "refs": {}
+   }
+  ]
+ },
+ "smplate": {
+  "model": "Body `Base`: x 0..60, y 0..40, z 0..2, converted to sheet metal at its top face",
+  "volume_mm3": 4800,
+  "steps": [
+   {
+    "id": "BF1",
+    "recipe": "extrude",
+    "params": {
+     "sketches": [
+      {
+       "name": "BS1",
+       "plane": "XY",
+       "curves": [
+        {
+         "line": [
+          [
+           0,
+           0
+          ],
+          [
+           60,
+           0
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           60,
+           0
+          ],
+          [
+           60,
+           40
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           60,
+           40
+          ],
+          [
+           0,
+           40
+          ]
+         ]
+        },
+        {
+         "line": [
+          [
+           0,
+           40
+          ],
+          [
+           0,
+           0
+          ]
+         ]
+        }
+       ]
+      }
+     ],
+     "operation": "NewBodyFeatureOperation",
+     "extent": {
+      "type": "distance",
+      "distance": 2,
+      "direction": "PositiveExtentDirection"
+     },
+     "body_names": [
+      "Base"
+     ]
+    },
+    "refs": {
+     "profile": [
+      {
+       "profile": {
+        "sketch": "BS1",
+        "at": [
+         30.0,
+         20.0
+        ]
+       }
+      }
+     ]
+    }
+   },
+   {
+    "id": "BSM",
+    "recipe": "to_sheet_metal",
+    "params": {},
+    "refs": {
+     "face": {
+      "face": {
+       "at": [
+        30,
+        20,
+        2
+       ],
+       "n": [
+        0,
+        0,
+        1
+       ]
+      }
+     }
+    }
+   }
+  ]
+ },
+ "meshcube": {
+  "model": "Mesh body `M`: x, y, z 0..20",
+  "volume_mm3": 0,
+  "steps": [
+   {
+    "id": "BM",
+    "recipe": "mesh_insert",
+    "params": {
+     "mesh": "cube20",
+     "body_names": [
+      "M"
+     ]
+    },
+    "refs": {}
+   }
+  ]
+ }
+}
