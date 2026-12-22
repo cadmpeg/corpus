@@ -1,0 +1,15 @@
+# Every CAD specimen under datasets/<format>/<dataset>/files/ must keep exact
+# bytes across Linux, macOS, and Windows—including ASCII CAD formats (.step,
+# .igs, .sat, .usda) whose line endings affect SHA-256 verification and decode.
+datasets/*/*/files/** binary
+
+# Text metadata, manifests, readbacks, specs, and scripts use LF line endings.
+*.toml text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.txt text eol=lf
+.gitattributes text eol=lf
+.gitignore text eol=lf

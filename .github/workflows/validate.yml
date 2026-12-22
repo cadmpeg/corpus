@@ -1,0 +1,36 @@
+# SPDX-License-Identifier: Apache-2.0
+name: Validate
+
+# Runs on every PR and push to main (no `paths:` filter so docs/CI-only PRs
+# never deadlock required checks, and no `edited` trigger so PR text edits do
+# not re-hash corpus binaries).
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name != 'push' }}
+
+jobs:
+  validate:
+    name: Validate corpus
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Checkout
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 1
+
+      - name: Run validator unit tests
+        run: python3 -m unittest discover -q -s scripts -p 'test_*.py'
+
+      - name: Validate corpus datasets
+        run: python3 scripts/validate_corpus.py

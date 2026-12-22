@@ -1,0 +1,72 @@
+# SPDX-License-Identifier: Apache-2.0
+name: DCO
+
+# Lives in its own workflow so it can subscribe to `edited` without re-running
+# corpus SHA-256 validation on every PR title or description edit.
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  dco:
+    name: DCO sign-off
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check the PR-level sign-off
+        id: pr
+        shell: bash
+        env:
+          PR_BODY: ${{ github.event.pull_request.body }}
+        run: |
+          set -euo pipefail
+
+          if grep -q '^- \[[xX]\] Signed off' <<<"$PR_BODY"; then
+            echo "::notice::PR description carries a checked sign-off declaration; DCO satisfied at the PR level."
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          elif grep -q '^Signed-off-by: .\+ <.\+@.\+>' <<<"$PR_BODY"; then
+            echo "::notice::PR description carries a Signed-off-by trailer; DCO satisfied at the PR level."
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Checkout
+        if: steps.pr.outputs.signed != 'true'
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - name: Check Signed-off-by on each commit
+        if: steps.pr.outputs.signed != 'true'
+        shell: bash
+        env:
+          BASE_SHA: ${{ github.event.pull_request.base.sha }}
+          HEAD_SHA: ${{ github.event.pull_request.head.sha }}
+        run: |
+          set -euo pipefail
+
+          exempt='^\.github/.*$'
+          missing=0
+          for sha in $(git rev-list --no-merges "$BASE_SHA".."$HEAD_SHA"); do
+            body="$(git log -1 --format=%B "$sha")"
+            if grep -q '^Signed-off-by: .\+ <.\+@.\+>' <<<"$body"; then
+              continue
+            fi
+
+            files="$(git diff-tree --no-commit-id --name-only -r "$sha")"
+            nonexempt="$(grep -vE "$exempt" <<<"$files" || true)"
+            if [ -n "$files" ] && [ -z "$nonexempt" ]; then
+              echo "::notice::Commit $sha has no sign-off but only touches .github/ plumbing; exempt from DCO."
+              continue
+            fi
+
+            echo "::error::Commit $sha lacks a Signed-off-by trailer (git commit -s)"
+            missing=1
+          done
+          exit "$missing"

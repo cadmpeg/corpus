@@ -1,0 +1,3 @@
+# Maintainer review required for CI workflows and validation tooling.
+/.github/ @pcurve
+/scripts/ @pcurve

@@ -1,0 +1,51 @@
+# SPDX-License-Identifier: CC0-1.0
+# Annotated dataset manifest template for cadmpeg/corpus.
+#
+# Place as `datasets/<format>/<dataset-name>/manifest.toml`.
+# Fields set under `[dataset]` act as defaults inherited by every `[[file]]`
+# entry below; individual `[[file]]` entries override only what differs.
+#
+# When promoting an individual specimen into `cadmpeg/cadmpeg/corpus/manifest.toml`,
+# expand the inherited `[dataset]` fields into the flat `[[file]]` entry, re-root
+# `filename` relative to `corpus/`, and set `source_url` to a tagged/pinned URL
+# in `cadmpeg/corpus`.
+
+[dataset]
+name = "fusion-controls"
+format = "f3d"
+description = "Systematic CC0 Autodesk Fusion control designs varying one setting per file."
+
+# Defaults inherited by every [[file]] entry (override per file as needed):
+author = "Example Contributor"
+authoring_app = "Autodesk Fusion"
+authoring_app_version = "2706.1.17"
+license = "CC0-1.0"
+acquisition_date = "2026-12-22"
+generator = "specs/generate.py"
+# Optional for direct contributor CC0 PRs (required for third-party tracks such
+# as LicenseRef-NIST-PD):
+source_url = "https://github.com/cadmpeg/cadmpeg/issues/4149"
+
+[[file]]
+# Required per file: path relative to this dataset directory, under `files/`.
+filename = "files/coil/coil_face_cut.f3d"
+sha256 = "0000000000000000000000000000000000000000000000000000000000000000"
+notes = "Face coil saved with operation Cut (578-byte form)."
+
+# Optional references (validated on disk when present; `#anchor` is allowed on spec_path):
+readback = "readbacks/coil/coil_face_cut.json"
+spec_path = "specs/coil.md#face-cut"
+spec_id = "coil.face_cut"
+
+# Optional summary topology counts; omit rather than duplicating full readbacks.
+[file.expected_topology]
+bodies = 1
+faces = 12
+
+[[file]]
+# Example UI-authored override: clears the inherited `generator` default.
+filename = "files/coil/coil_ui_only_option.f3d"
+generator = ""
+sha256 = "1111111111111111111111111111111111111111111111111111111111111111"
+notes = "UI-authored control for an option unavailable through the scripting API."
+readback = "readbacks/coil/coil_ui_only_option.json"
