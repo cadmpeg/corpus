@@ -1,0 +1,446 @@
+{
+ "id": "pilot_thread",
+ "license": "CC0 1.0 (synthetic; built from the suite spec in a new empty design through the Fusion API)",
+ "app_version": "2706.1.17",
+ "units": "mm, degrees",
+ "case": {
+  "id": "pilot_thread",
+  "mode": "api",
+  "recipe": "thread",
+  "base": "cyl",
+  "tool": "pilot",
+  "factor": "pilot",
+  "tests": "Pilot: schema and builder check",
+  "params": {
+   "thread_type": "ISO Metric profile",
+   "designation": "M20x2.5",
+   "class": "6g",
+   "internal": false,
+   "full_length": false,
+   "length": 10,
+   "offset": 2,
+   "location": "HighEndThreadLocation"
+  },
+  "refs": {
+   "faces": [
+    {
+     "face": {
+      "at": [
+       10,
+       0,
+       10
+      ]
+     }
+    }
+   ]
+  },
+  "readback": [
+   "bodies",
+   "volume",
+   "area",
+   "faces",
+   "edges",
+   "bbox",
+   "params",
+   "feature_props",
+   "timeline",
+   "cyl_faces"
+  ],
+  "expect": {
+   "body_count": 1
+  }
+ },
+ "cloud": "never saved; exported locally with FusionArchiveExportOptions; document closed without saving",
+ "readback": {
+  "bodies": [
+   {
+    "name": "Base",
+    "component": "(Unsaved)",
+    "kind": "solid",
+    "volume_mm3": 6152.242,
+    "area_mm2": 1858.698,
+    "faces": 3,
+    "edges": 2,
+    "vertices": 2,
+    "shells": 1,
+    "bbox_min_mm": [
+     -9.89525,
+     -9.89525,
+     0.0
+    ],
+    "bbox_max_mm": [
+     9.89525,
+     9.89525,
+     20.0
+    ],
+    "visible": true,
+    "light_bulb": true,
+    "is_sheet_metal": false,
+    "occurrence": null
+   }
+  ],
+  "volume_mm3": 6152.242,
+  "body_count": 1,
+  "mesh_body_count": 0,
+  "timeline": {
+   "items": [
+    {
+     "index": 0,
+     "name": "BS1",
+     "type": "Sketch",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 1,
+     "name": "Extrude1",
+     "type": "ExtrudeFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 2,
+     "name": "Thread1",
+     "type": "ThreadFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    }
+   ],
+   "marker": 3,
+   "count": 3,
+   "groups": []
+  },
+  "area_mm2": 1858.698,
+  "faces": {
+   "Base": [
+    {
+     "type": "Cylinder",
+     "area_mm2": 1243.4738,
+     "centroid_mm": [
+      0.0,
+      0.0,
+      10.0
+     ],
+     "normal": [
+      -1.0,
+      -0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 307.6121,
+     "centroid_mm": [
+      0.0,
+      0.0,
+      20.0
+     ],
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 307.6121,
+     "centroid_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    }
+   ]
+  },
+  "edges": {
+   "Base": [
+    {
+     "type": "Circle3D",
+     "length_mm": 62.1737,
+     "start_mm": [
+      -9.89525,
+      0.0,
+      20.0
+     ],
+     "end_mm": [
+      -9.89525,
+      0.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Circle3D",
+     "length_mm": 62.1737,
+     "start_mm": [
+      -9.89525,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      -9.89525,
+      0.0,
+      0.0
+     ]
+    }
+   ]
+  },
+  "bbox_mm": {
+   "min": [
+    -9.89525,
+    -9.89525,
+    0.0
+   ],
+   "max": [
+    9.89525,
+    9.89525,
+    20.0
+   ]
+  },
+  "params": [
+   {
+    "name": "d1",
+    "expression": "20 mm",
+    "value": 2.0,
+    "unit": "mm",
+    "role": "AlongDistance",
+    "kind": "ModelParameter",
+    "feature": "Extrude1",
+    "comment": ""
+   },
+   {
+    "name": "d2",
+    "expression": "0.0 deg",
+    "value": 0.0,
+    "unit": "deg",
+    "role": "TaperAngle",
+    "kind": "ModelParameter",
+    "feature": "Extrude1",
+    "comment": ""
+   },
+   {
+    "name": "d3",
+    "expression": "2 mm",
+    "value": 0.2,
+    "unit": "mm",
+    "role": "ThreadOffset",
+    "kind": "ModelParameter",
+    "feature": "Thread1",
+    "comment": ""
+   },
+   {
+    "name": "d4",
+    "expression": "10 mm",
+    "value": 1.0,
+    "unit": "mm",
+    "role": "ThreadLength",
+    "kind": "ModelParameter",
+    "feature": "Thread1",
+    "comment": ""
+   }
+  ],
+  "feature_props": [
+   {
+    "step": "BF1",
+    "recipe": "extrude",
+    "object": "ExtrudeFeature",
+    "name": "Extrude1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "endFaces": {
+      "type": "BRepFaces",
+      "count": 1,
+      "items": [
+       {
+        "type": "BRepFace",
+        "name": null
+       }
+      ]
+     },
+     "extentDefinition": {
+      "type": "DistanceExtentDefinition",
+      "props": {
+       "distance": {
+        "type": "ModelParameter",
+        "name": "d1",
+        "expression": "20 mm",
+        "value": 2.0,
+        "unit": "mm"
+       },
+       "isSymmetric": false,
+       "parentFeature": {
+        "type": "ExtrudeFeature",
+        "name": "Extrude1"
+       }
+      }
+     },
+     "extentOne": {
+      "type": "DistanceExtentDefinition",
+      "props": {
+       "distance": {
+        "type": "ModelParameter",
+        "name": "d1",
+        "expression": "20 mm",
+        "value": 2.0,
+        "unit": "mm"
+       },
+       "isSymmetric": false,
+       "parentFeature": {
+        "type": "ExtrudeFeature",
+        "name": "Extrude1"
+       }
+      }
+     },
+     "extentTwo": null,
+     "extentType": 0,
+     "hasTwoExtents": false,
+     "isParametric": true,
+     "isSolid": true,
+     "isSuppressed": false,
+     "isThinExtrude": false,
+     "name": "Extrude1",
+     "operation": 3,
+     "participantBodies": "API_ERR: 3 : Didn't roll editing feature back.",
+     "profile": {
+      "type": "Profile",
+      "name": null
+     },
+     "sideFaces": {
+      "type": "BRepFaces",
+      "count": 1,
+      "items": [
+       {
+        "type": "BRepFace",
+        "name": null
+       }
+      ]
+     },
+     "startExtent": {
+      "type": "ProfilePlaneStartDefinition",
+      "props": {
+       "parentFeature": {
+        "type": "ExtrudeFeature",
+        "name": "Extrude1"
+       },
+       "profilePlane": {
+        "type": "Plane",
+        "name": null
+       }
+      }
+     },
+     "startFaces": {
+      "type": "BRepFaces",
+      "count": 1,
+      "items": [
+       {
+        "type": "BRepFace",
+        "name": null
+       }
+      ]
+     },
+     "symmetricExtent": null,
+     "taperAngle": {
+      "type": "ModelParameter",
+      "name": "d2",
+      "expression": "0.0 deg",
+      "value": 0.0,
+      "unit": "deg"
+     },
+     "taperAngleOne": {
+      "type": "ModelParameter",
+      "name": "d2",
+      "expression": "0.0 deg",
+      "value": 0.0,
+      "unit": "deg"
+     },
+     "taperAngleTwo": null,
+     "thinExtrudeWallLocationOne": 0,
+     "thinExtrudeWallLocationTwo": 0,
+     "thinExtrudeWallThicknessOne": null,
+     "thinExtrudeWallThicknessTwo": null
+    }
+   },
+   {
+    "step": "F",
+    "recipe": "thread",
+    "object": "ThreadFeature",
+    "name": "Thread1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "hole": null,
+     "inputCylindricalFace": "API_ERR: 3 : Didn't roll editing feature back.",
+     "inputCylindricalFaces": "API_ERR: 3 : Didn't roll editing feature back.",
+     "isFullLength": false,
+     "isModeled": false,
+     "isParametric": true,
+     "isRightHanded": true,
+     "isSuppressed": false,
+     "name": "Thread1",
+     "threadInfo": {
+      "type": "ThreadInfo",
+      "name": null
+     },
+     "threadLength": {
+      "type": "ModelParameter",
+      "name": "d4",
+      "expression": "10 mm",
+      "value": 1.0,
+      "unit": "mm"
+     },
+     "threadLocation": 0,
+     "threadOffset": {
+      "type": "ModelParameter",
+      "name": "d3",
+      "expression": "2 mm",
+      "value": 0.2,
+      "unit": "mm"
+     }
+    }
+   }
+  ],
+  "cyl_faces": [
+   {
+    "body": "Base",
+    "axis_origin_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "axis": [
+     0.0,
+     0.0,
+     1.0
+    ],
+    "radius_mm": 9.89525
+   }
+  ],
+  "canvases": [],
+  "decals": [],
+  "analyses": []
+ },
+ "notes": [],
+ "api_required_defaults": [],
+ "expect": {
+  "body_count": 1
+ },
+ "expect_mismatch": [],
+ "export_ok": true,
+ "file": "pilot_thread.f3d",
+ "status": "built",
+ "secs": 0.6
+}

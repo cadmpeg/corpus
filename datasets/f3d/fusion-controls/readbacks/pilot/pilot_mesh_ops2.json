@@ -1,0 +1,274 @@
+{
+ "id": "pilot_mesh_ops2",
+ "license": "CC0 1.0 (synthetic; built from the suite spec in a new empty design through the Fusion API)",
+ "app_version": "2706.1.17",
+ "units": "mm, degrees",
+ "case": {
+  "id": "pilot_mesh_ops2",
+  "mode": "api",
+  "recipe": "sequence",
+  "base": "meshcube",
+  "tool": "pilot",
+  "factor": "pilot",
+  "tests": "Pilot: schema and builder check",
+  "params": {
+   "steps": [
+    {
+     "id": "M2",
+     "recipe": "mesh_insert",
+     "params": {
+      "mesh": "cube20_open",
+      "body_names": [
+       "M2"
+      ]
+     },
+     "refs": {},
+     "_names_done": true
+    },
+    {
+     "id": "MC",
+     "recipe": "mesh_combine",
+     "params": {
+      "operation": "MergeMeshCombineType"
+     },
+     "refs": {
+      "target": {
+       "mesh_body": "M"
+      },
+      "tools": [
+       {
+        "mesh_body": "M2"
+       }
+      ]
+     }
+    },
+    {
+     "id": "SE",
+     "recipe": "mesh_separate",
+     "params": {
+      "type": "ShellMeshSeparateType",
+      "keep_body": false
+     },
+     "refs": {
+      "mesh": {
+       "mesh_body": "M"
+      }
+     }
+    }
+   ]
+  },
+  "refs": {},
+  "readback": [
+   "bodies",
+   "volume",
+   "area",
+   "faces",
+   "edges",
+   "bbox",
+   "params",
+   "feature_props",
+   "timeline",
+   "mesh"
+  ]
+ },
+ "cloud": "never saved; exported locally with FusionArchiveExportOptions; document closed without saving",
+ "readback": {
+  "bodies": [],
+  "volume_mm3": 0,
+  "body_count": 0,
+  "mesh_body_count": 2,
+  "timeline": {
+   "items": [
+    {
+     "index": 0,
+     "name": "Base Feature1",
+     "type": "BaseFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 1,
+     "name": "Base Feature2",
+     "type": "BaseFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 2,
+     "name": "MeshCombine1",
+     "type": "MeshCombineFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 3,
+     "name": "MeshSeparate1",
+     "type": "MeshSeparateFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    }
+   ],
+   "marker": 4,
+   "count": 4,
+   "groups": []
+  },
+  "area_mm2": 0,
+  "faces": {},
+  "edges": {},
+  "params": [],
+  "feature_props": [
+   {
+    "step": "BM",
+    "recipe": "mesh_insert",
+    "object": "BaseFeature",
+    "name": "Base Feature1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "constructionAxes": {
+      "type": "API_ERR: 'ConstructionAxisVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "constructionPlanes": {
+      "type": "API_ERR: 'ConstructionPlaneVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "constructionPoints": {
+      "type": "API_ERR: 'ConstructionPointVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "isParametric": true,
+     "isSuppressed": false,
+     "meshBodies": {
+      "type": "API_ERR: 'MeshBodyVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "name": "Base Feature1",
+     "sketches": {
+      "type": "API_ERR: 'SketchVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "sourceBodies": {
+      "type": "API_ERR: 'BRepBodyVector' object has no attribute 'objectType'",
+      "name": null
+     }
+    }
+   },
+   {
+    "step": "M2",
+    "recipe": "mesh_insert",
+    "object": "BaseFeature",
+    "name": "Base Feature2",
+    "health": 0,
+    "message": "",
+    "props": {
+     "constructionAxes": {
+      "type": "API_ERR: 'ConstructionAxisVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "constructionPlanes": {
+      "type": "API_ERR: 'ConstructionPlaneVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "constructionPoints": {
+      "type": "API_ERR: 'ConstructionPointVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "isParametric": true,
+     "isSuppressed": false,
+     "meshBodies": {
+      "type": "API_ERR: 'MeshBodyVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "name": "Base Feature2",
+     "sketches": {
+      "type": "API_ERR: 'SketchVector' object has no attribute 'objectType'",
+      "name": null
+     },
+     "sourceBodies": {
+      "type": "API_ERR: 'BRepBodyVector' object has no attribute 'objectType'",
+      "name": null
+     }
+    }
+   },
+   {
+    "step": "MC",
+    "recipe": "mesh_combine",
+    "object": "MeshCombineFeature",
+    "name": "MeshCombine1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "algorithmType": 0,
+     "isKeepToolBodies": false,
+     "isNewComponent": false,
+     "isParametric": true,
+     "isSuppressed": false,
+     "meshCombineOperationType": 3,
+     "name": "MeshCombine1",
+     "targetBody": {
+      "type": "MeshBody",
+      "name": "M"
+     },
+     "toolBodies": {
+      "type": "API_ERR: 'MeshBodyVector' object has no attribute 'objectType'",
+      "name": null
+     }
+    }
+   },
+   {
+    "step": "SE",
+    "recipe": "mesh_separate",
+    "object": "MeshSeparateFeature",
+    "name": "MeshSeparate1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "isKeepBody": false,
+     "isMultipleBodies": false,
+     "isParametric": true,
+     "isSuppressed": false,
+     "mesh": {
+      "type": "MeshBody",
+      "name": "M"
+     },
+     "meshSeparateType": 0,
+     "name": "MeshSeparate1"
+    }
+   }
+  ],
+  "mesh": [
+   {
+    "name": "MeshBody3",
+    "error": "'PolygonMesh' object has no attribute 'nodeIndices'"
+   },
+   {
+    "name": "MeshBody4",
+    "error": "'PolygonMesh' object has no attribute 'nodeIndices'"
+   }
+  ],
+  "canvases": [],
+  "decals": [],
+  "analyses": []
+ },
+ "notes": [],
+ "api_required_defaults": [],
+ "expect": null,
+ "expect_mismatch": [],
+ "export_ok": true,
+ "file": "pilot_mesh_ops2.f3d",
+ "status": "built",
+ "secs": 0.5
+}

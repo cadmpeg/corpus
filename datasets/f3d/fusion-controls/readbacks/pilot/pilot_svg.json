@@ -1,0 +1,444 @@
+{
+ "id": "pilot_svg",
+ "license": "CC0 1.0 (synthetic; built from the suite spec in a new empty design through the Fusion API)",
+ "app_version": "2706.1.17",
+ "units": "mm, degrees",
+ "case": {
+  "id": "pilot_svg",
+  "mode": "api",
+  "recipe": "sequence",
+  "base": "empty",
+  "tool": "pilot",
+  "factor": "pilot",
+  "tests": "Pilot: schema and builder check",
+  "params": {
+   "steps": [
+    {
+     "id": "S",
+     "recipe": "sketch",
+     "params": {
+      "sketches": [
+       {
+        "name": "A",
+        "plane": "XY",
+        "curves": []
+       }
+      ]
+     },
+     "refs": {}
+    },
+    {
+     "id": "I",
+     "recipe": "import_svg",
+     "params": {
+      "x": 0,
+      "y": 0,
+      "scale": 1
+     },
+     "refs": {
+      "sketch": {
+       "sketch": "A"
+      }
+     }
+    }
+   ]
+  },
+  "refs": {},
+  "readback": [
+   "bodies",
+   "volume",
+   "area",
+   "faces",
+   "edges",
+   "bbox",
+   "params",
+   "feature_props",
+   "timeline",
+   "sketches"
+  ]
+ },
+ "cloud": "never saved; exported locally with FusionArchiveExportOptions; document closed without saving",
+ "readback": {
+  "bodies": [],
+  "volume_mm3": 0,
+  "body_count": 0,
+  "mesh_body_count": 0,
+  "timeline": {
+   "items": [
+    {
+     "index": 0,
+     "name": "A",
+     "type": "Sketch",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    }
+   ],
+   "marker": 1,
+   "count": 1,
+   "groups": []
+  },
+  "area_mm2": 0,
+  "faces": {},
+  "edges": {},
+  "params": [],
+  "feature_props": [
+   {
+    "step": "S",
+    "recipe": "sketch",
+    "object": "Sketch",
+    "name": "A",
+    "health": 0,
+    "message": "",
+    "props": {
+     "areConstraintsShown": true,
+     "areDimensionsShown": false,
+     "arePointsShown": true,
+     "areProfilesShown": true,
+     "baseOrFormFeature": null,
+     "boundingBox": {
+      "type": "BoundingBox3D",
+      "name": null
+     },
+     "deriveFeature": null,
+     "geometricConstraints": {
+      "type": "GeometricConstraints",
+      "count": 0,
+      "items": []
+     },
+     "isComputeDeferred": false,
+     "isConstructionGeometryShown": true,
+     "isDerived": false,
+     "isFullyConstrained": true,
+     "isLightBulbOn": true,
+     "isModelSliced": false,
+     "isParametric": true,
+     "isProjectedGeometryShown": true,
+     "isVisible": true,
+     "name": "A",
+     "origin": {
+      "point_mm": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "originPoint": {
+      "type": "SketchPoint",
+      "name": null
+     },
+     "profiles": {
+      "type": "Profiles",
+      "count": 1,
+      "items": [
+       {
+        "type": "Profile",
+        "name": null
+       }
+      ]
+     },
+     "referencePlane": {
+      "type": "ConstructionPlane",
+      "name": "XY"
+     },
+     "revisionId": "9bb3de26-5984-495a-8d1c-b94f487104f3",
+     "sketchCurves": {
+      "type": "SketchCurves",
+      "count": 3,
+      "items": [
+       {
+        "type": "SketchLine",
+        "name": null
+       },
+       {
+        "type": "SketchLine",
+        "name": null
+       },
+       {
+        "type": "SketchLine",
+        "name": null
+       }
+      ]
+     },
+     "sketchDimensions": {
+      "type": "SketchDimensions",
+      "count": 0,
+      "items": []
+     },
+     "sketchPoints": {
+      "type": "SketchPoints",
+      "count": 4,
+      "items": [
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       }
+      ]
+     },
+     "sketchTexts": {
+      "type": "SketchTexts",
+      "count": 0,
+      "items": []
+     },
+     "transform": {
+      "type": "Matrix3D",
+      "name": null
+     },
+     "xDirection": {
+      "vector": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "yDirection": {
+      "vector": [
+       0.0,
+       1.0,
+       0.0
+      ]
+     }
+    }
+   },
+   {
+    "step": "I",
+    "recipe": "import_svg",
+    "object": "Sketch",
+    "name": "A",
+    "health": 0,
+    "message": "",
+    "props": {
+     "areConstraintsShown": true,
+     "areDimensionsShown": false,
+     "arePointsShown": true,
+     "areProfilesShown": true,
+     "baseOrFormFeature": null,
+     "boundingBox": {
+      "type": "BoundingBox3D",
+      "name": null
+     },
+     "deriveFeature": null,
+     "geometricConstraints": {
+      "type": "GeometricConstraints",
+      "count": 0,
+      "items": []
+     },
+     "isComputeDeferred": false,
+     "isConstructionGeometryShown": true,
+     "isDerived": false,
+     "isFullyConstrained": true,
+     "isLightBulbOn": true,
+     "isModelSliced": false,
+     "isParametric": true,
+     "isProjectedGeometryShown": true,
+     "isVisible": true,
+     "name": "A",
+     "origin": {
+      "point_mm": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     },
+     "originPoint": {
+      "type": "SketchPoint",
+      "name": null
+     },
+     "profiles": {
+      "type": "Profiles",
+      "count": 1,
+      "items": [
+       {
+        "type": "Profile",
+        "name": null
+       }
+      ]
+     },
+     "referencePlane": {
+      "type": "ConstructionPlane",
+      "name": "XY"
+     },
+     "revisionId": "9bb3de26-5984-495a-8d1c-b94f487104f3",
+     "sketchCurves": {
+      "type": "SketchCurves",
+      "count": 3,
+      "items": [
+       {
+        "type": "SketchLine",
+        "name": null
+       },
+       {
+        "type": "SketchLine",
+        "name": null
+       },
+       {
+        "type": "SketchLine",
+        "name": null
+       }
+      ]
+     },
+     "sketchDimensions": {
+      "type": "SketchDimensions",
+      "count": 0,
+      "items": []
+     },
+     "sketchPoints": {
+      "type": "SketchPoints",
+      "count": 4,
+      "items": [
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       },
+       {
+        "type": "SketchPoint",
+        "name": null
+       }
+      ]
+     },
+     "sketchTexts": {
+      "type": "SketchTexts",
+      "count": 0,
+      "items": []
+     },
+     "transform": {
+      "type": "Matrix3D",
+      "name": null
+     },
+     "xDirection": {
+      "vector": [
+       1.0,
+       0.0,
+       0.0
+      ]
+     },
+     "yDirection": {
+      "vector": [
+       0.0,
+       1.0,
+       0.0
+      ]
+     }
+    }
+   }
+  ],
+  "sketches": [
+   {
+    "name": "A",
+    "component": "(Unsaved)",
+    "origin_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "xDirection": [
+     1.0,
+     0.0,
+     0.0
+    ],
+    "yDirection": [
+     0.0,
+     1.0,
+     0.0
+    ],
+    "visible": true,
+    "curves": [
+     {
+      "type": "SketchLine",
+      "construction": false,
+      "centerline": false,
+      "reference": false,
+      "fixed": true,
+      "linked": false,
+      "start_mm": [
+       0.0,
+       0.0,
+       0.0
+      ],
+      "end_mm": [
+       5.291667,
+       0.0,
+       0.0
+      ]
+     },
+     {
+      "type": "SketchLine",
+      "construction": false,
+      "centerline": false,
+      "reference": false,
+      "fixed": true,
+      "linked": false,
+      "start_mm": [
+       5.291667,
+       0.0,
+       0.0
+      ],
+      "end_mm": [
+       0.0,
+       -2.645833,
+       0.0
+      ]
+     },
+     {
+      "type": "SketchLine",
+      "construction": false,
+      "centerline": false,
+      "reference": false,
+      "fixed": true,
+      "linked": false,
+      "start_mm": [
+       0.0,
+       -2.645833,
+       0.0
+      ],
+      "end_mm": [
+       0.0,
+       0.0,
+       0.0
+      ]
+     }
+    ],
+    "points": 4,
+    "texts": [],
+    "constraints": [],
+    "dimensions": [],
+    "profile_areas_mm2": [
+     7.0004
+    ]
+   }
+  ],
+  "canvases": [],
+  "decals": [],
+  "analyses": []
+ },
+ "notes": [],
+ "api_required_defaults": [],
+ "expect": null,
+ "expect_mismatch": [],
+ "export_ok": true,
+ "file": "pilot_svg.f3d",
+ "status": "built",
+ "secs": 0.4
+}

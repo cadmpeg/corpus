@@ -1,0 +1,1296 @@
+{
+ "id": "pilot_sheet_flanges",
+ "license": "CC0 1.0 (synthetic; built from the suite spec in a new empty design through the Fusion API)",
+ "app_version": "2706.1.17",
+ "units": "mm, degrees",
+ "case": {
+  "id": "pilot_sheet_flanges",
+  "mode": "api",
+  "recipe": "sequence",
+  "base": "empty",
+  "tool": "pilot",
+  "factor": "pilot",
+  "tests": "Pilot: schema and builder check",
+  "params": {
+   "steps": [
+    {
+     "id": "BF",
+     "recipe": "base_flange",
+     "params": {
+      "sketches": [
+       {
+        "name": "S1",
+        "plane": "XY",
+        "curves": [
+         {
+          "line": [
+           [
+            0,
+            0
+           ],
+           [
+            60,
+            0
+           ]
+          ]
+         },
+         {
+          "line": [
+           [
+            60,
+            0
+           ],
+           [
+            60,
+            40
+           ]
+          ]
+         },
+         {
+          "line": [
+           [
+            60,
+            40
+           ],
+           [
+            0,
+            40
+           ]
+          ]
+         },
+         {
+          "line": [
+           [
+            0,
+            40
+           ],
+           [
+            0,
+            0
+           ]
+          ]
+         }
+        ]
+       }
+      ],
+      "side": "side_one"
+     },
+     "refs": {
+      "profile": [
+       {
+        "profile": {
+         "sketch": "S1",
+         "at": [
+          30,
+          20
+         ]
+        }
+       }
+      ]
+     }
+    },
+    {
+     "id": "CF",
+     "recipe": "contour_flange",
+     "params": {
+      "sketches": [
+       {
+        "name": "S2",
+        "plane": "XZ",
+        "curves": [
+         {
+          "line": [
+           [
+            100,
+            0
+           ],
+           [
+            130,
+            0
+           ]
+          ],
+          "name": "a"
+         },
+         {
+          "line": [
+           [
+            130,
+            0
+           ],
+           [
+            130,
+            -20
+           ]
+          ],
+          "name": "b"
+         }
+        ]
+       }
+      ],
+      "distance": 25
+     },
+     "refs": {
+      "curves": [
+       {
+        "curve": "S2.a"
+       },
+       {
+        "curve": "S2.b"
+       }
+      ]
+     }
+    }
+   ]
+  },
+  "refs": {},
+  "readback": [
+   "bodies",
+   "volume",
+   "area",
+   "faces",
+   "edges",
+   "bbox",
+   "params",
+   "feature_props",
+   "timeline",
+   "sheet_metal",
+   "cyl_faces"
+  ]
+ },
+ "cloud": "never saved; exported locally with FusionArchiveExportOptions; document closed without saving",
+ "readback": {
+  "bodies": [
+   {
+    "name": "Body1",
+    "component": "(Unsaved)",
+    "kind": "solid",
+    "volume_mm3": 6000.0,
+    "area_mm2": 5300.0,
+    "faces": 6,
+    "edges": 12,
+    "vertices": 8,
+    "shells": 1,
+    "bbox_min_mm": [
+     0.0,
+     0.0,
+     0.0
+    ],
+    "bbox_max_mm": [
+     60.0,
+     40.0,
+     2.5
+    ],
+    "visible": true,
+    "light_bulb": true,
+    "is_sheet_metal": true,
+    "occurrence": null
+   },
+   {
+    "name": "Body2",
+    "component": "(Unsaved)",
+    "kind": "solid",
+    "volume_mm3": 2868.1554,
+    "area_mm2": 2648.9767,
+    "faces": 14,
+    "edges": 28,
+    "vertices": 16,
+    "shells": 1,
+    "bbox_min_mm": [
+     100.0,
+     0.0,
+     0.0
+    ],
+    "bbox_max_mm": [
+     130.0,
+     25.0,
+     20.0
+    ],
+    "visible": true,
+    "light_bulb": true,
+    "is_sheet_metal": true,
+    "occurrence": null
+   }
+  ],
+  "volume_mm3": 8868.1554,
+  "body_count": 2,
+  "mesh_body_count": 0,
+  "timeline": {
+   "items": [
+    {
+     "index": 0,
+     "name": "S1",
+     "type": "Sketch",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 1,
+     "name": "BaseFlange1",
+     "type": "FlangeFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 2,
+     "name": "S2",
+     "type": "Sketch",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    },
+    {
+     "index": 3,
+     "name": "ContourFlange2",
+     "type": "FlangeFeature",
+     "isSuppressed": false,
+     "isRolledBack": false,
+     "healthState": 0,
+     "message": "",
+     "group": null
+    }
+   ],
+   "marker": 4,
+   "count": 4,
+   "groups": []
+  },
+  "area_mm2": 7948.9767,
+  "faces": {
+   "Body1": [
+    {
+     "type": "Plane",
+     "area_mm2": 150.0,
+     "centroid_mm": [
+      30.0,
+      40.0,
+      1.25
+     ],
+     "normal": [
+      0.0,
+      1.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 100.0,
+     "centroid_mm": [
+      60.0,
+      20.0,
+      1.25
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 150.0,
+     "centroid_mm": [
+      30.0,
+      0.0,
+      1.25
+     ],
+     "normal": [
+      0.0,
+      -1.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 100.0,
+     "centroid_mm": [
+      0.0,
+      20.0,
+      1.25
+     ],
+     "normal": [
+      -1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 2400.0,
+     "centroid_mm": [
+      30.0,
+      20.0,
+      2.5
+     ],
+     "normal": [
+      0.0,
+      0.0,
+      1.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 2400.0,
+     "centroid_mm": [
+      30.0,
+      20.0,
+      0.0
+     ],
+     "normal": [
+      -0.0,
+      -0.0,
+      -1.0
+     ]
+    }
+   ],
+   "Body2": [
+    {
+     "type": "Cylinder",
+     "area_mm2": 98.1748,
+     "centroid_mm": [
+      126.591549,
+      12.5,
+      3.408451
+     ],
+     "normal": [
+      -0.707107,
+      -0.0,
+      0.707107
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 375.0,
+     "centroid_mm": [
+      127.5,
+      12.5,
+      12.5
+     ],
+     "normal": [
+      -1.0,
+      -0.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 625.0,
+     "centroid_mm": [
+      112.5,
+      12.5,
+      2.5
+     ],
+     "normal": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "type": "Cylinder",
+     "area_mm2": 196.3495,
+     "centroid_mm": [
+      128.183099,
+      12.5,
+      1.816901
+     ],
+     "normal": [
+      0.707107,
+      0.0,
+      -0.707107
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 375.0,
+     "centroid_mm": [
+      130.0,
+      12.5,
+      12.5
+     ],
+     "normal": [
+      1.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 625.0,
+     "centroid_mm": [
+      112.5,
+      12.5,
+      0.0
+     ],
+     "normal": [
+      0.0,
+      0.0,
+      -1.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 14.7262,
+     "centroid_mm": [
+      127.475744,
+      25.0,
+      2.524256
+     ],
+     "normal": [
+      -0.0,
+      1.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 14.7262,
+     "centroid_mm": [
+      127.475744,
+      0.0,
+      2.524256
+     ],
+     "normal": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 37.5,
+     "centroid_mm": [
+      128.75,
+      0.0,
+      12.5
+     ],
+     "normal": [
+      -0.0,
+      -1.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 62.5,
+     "centroid_mm": [
+      128.75,
+      12.5,
+      20.0
+     ],
+     "normal": [
+      -0.0,
+      -0.0,
+      1.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 37.5,
+     "centroid_mm": [
+      128.75,
+      25.0,
+      12.5
+     ],
+     "normal": [
+      -0.0,
+      1.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 62.5,
+     "centroid_mm": [
+      112.5,
+      25.0,
+      1.25
+     ],
+     "normal": [
+      -0.0,
+      1.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 62.5,
+     "centroid_mm": [
+      100.0,
+      12.5,
+      1.25
+     ],
+     "normal": [
+      -1.0,
+      0.0,
+      -0.0
+     ]
+    },
+    {
+     "type": "Plane",
+     "area_mm2": 62.5,
+     "centroid_mm": [
+      112.5,
+      0.0,
+      1.25
+     ],
+     "normal": [
+      0.0,
+      -1.0,
+      -0.0
+     ]
+    }
+   ]
+  },
+  "edges": {
+   "Body1": [
+    {
+     "type": "Line3D",
+     "length_mm": 60.0,
+     "start_mm": [
+      60.0,
+      40.0,
+      0.0
+     ],
+     "end_mm": [
+      0.0,
+      40.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      0.0,
+      40.0,
+      0.0
+     ],
+     "end_mm": [
+      0.0,
+      40.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 60.0,
+     "start_mm": [
+      60.0,
+      40.0,
+      2.5
+     ],
+     "end_mm": [
+      0.0,
+      40.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      60.0,
+      40.0,
+      0.0
+     ],
+     "end_mm": [
+      60.0,
+      40.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 40.0,
+     "start_mm": [
+      60.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      60.0,
+      40.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 40.0,
+     "start_mm": [
+      60.0,
+      0.0,
+      2.5
+     ],
+     "end_mm": [
+      60.0,
+      40.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      60.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      60.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 60.0,
+     "start_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      60.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 60.0,
+     "start_mm": [
+      0.0,
+      0.0,
+      2.5
+     ],
+     "end_mm": [
+      60.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      0.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      0.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 40.0,
+     "start_mm": [
+      0.0,
+      40.0,
+      0.0
+     ],
+     "end_mm": [
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 40.0,
+     "start_mm": [
+      0.0,
+      40.0,
+      2.5
+     ],
+     "end_mm": [
+      0.0,
+      0.0,
+      2.5
+     ]
+    }
+   ],
+   "Body2": [
+    {
+     "type": "Arc3D",
+     "length_mm": 3.927,
+     "start_mm": [
+      127.5,
+      25.0,
+      5.0
+     ],
+     "end_mm": [
+      125.0,
+      25.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      125.0,
+      25.0,
+      2.5
+     ],
+     "end_mm": [
+      125.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Arc3D",
+     "length_mm": 3.927,
+     "start_mm": [
+      125.0,
+      0.0,
+      2.5
+     ],
+     "end_mm": [
+      127.5,
+      0.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      127.5,
+      0.0,
+      5.0
+     ],
+     "end_mm": [
+      127.5,
+      25.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 15.0,
+     "start_mm": [
+      127.5,
+      0.0,
+      5.0
+     ],
+     "end_mm": [
+      127.5,
+      0.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      127.5,
+      0.0,
+      20.0
+     ],
+     "end_mm": [
+      127.5,
+      25.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 15.0,
+     "start_mm": [
+      127.5,
+      25.0,
+      20.0
+     ],
+     "end_mm": [
+      127.5,
+      25.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      125.0,
+      25.0,
+      2.5
+     ],
+     "end_mm": [
+      100.0,
+      25.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      100.0,
+      0.0,
+      2.5
+     ],
+     "end_mm": [
+      100.0,
+      25.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      100.0,
+      0.0,
+      2.5
+     ],
+     "end_mm": [
+      125.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Arc3D",
+     "length_mm": 7.854,
+     "start_mm": [
+      130.0,
+      25.0,
+      5.0
+     ],
+     "end_mm": [
+      125.0,
+      25.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      130.0,
+      0.0,
+      5.0
+     ],
+     "end_mm": [
+      130.0,
+      25.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Arc3D",
+     "length_mm": 7.854,
+     "start_mm": [
+      125.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      130.0,
+      0.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      125.0,
+      25.0,
+      0.0
+     ],
+     "end_mm": [
+      125.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 15.0,
+     "start_mm": [
+      130.0,
+      25.0,
+      20.0
+     ],
+     "end_mm": [
+      130.0,
+      25.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      130.0,
+      0.0,
+      20.0
+     ],
+     "end_mm": [
+      130.0,
+      25.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 15.0,
+     "start_mm": [
+      130.0,
+      0.0,
+      5.0
+     ],
+     "end_mm": [
+      130.0,
+      0.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      100.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      125.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      100.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      100.0,
+      25.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 25.0,
+     "start_mm": [
+      125.0,
+      25.0,
+      0.0
+     ],
+     "end_mm": [
+      100.0,
+      25.0,
+      0.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      125.0,
+      25.0,
+      0.0
+     ],
+     "end_mm": [
+      125.0,
+      25.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      130.0,
+      25.0,
+      5.0
+     ],
+     "end_mm": [
+      127.5,
+      25.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      130.0,
+      0.0,
+      5.0
+     ],
+     "end_mm": [
+      127.5,
+      0.0,
+      5.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      125.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      125.0,
+      0.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      130.0,
+      0.0,
+      20.0
+     ],
+     "end_mm": [
+      127.5,
+      0.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      130.0,
+      25.0,
+      20.0
+     ],
+     "end_mm": [
+      127.5,
+      25.0,
+      20.0
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      100.0,
+      25.0,
+      0.0
+     ],
+     "end_mm": [
+      100.0,
+      25.0,
+      2.5
+     ]
+    },
+    {
+     "type": "Line3D",
+     "length_mm": 2.5,
+     "start_mm": [
+      100.0,
+      0.0,
+      0.0
+     ],
+     "end_mm": [
+      100.0,
+      0.0,
+      2.5
+     ]
+    }
+   ]
+  },
+  "bbox_mm": {
+   "min": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "max": [
+    130.0,
+    40.0,
+    20.0
+   ]
+  },
+  "params": [
+   {
+    "name": "d2",
+    "expression": "25 mm",
+    "value": 2.5,
+    "unit": "mm",
+    "role": "AlongDistance",
+    "kind": "ModelParameter",
+    "feature": "ContourFlange2",
+    "comment": ""
+   }
+  ],
+  "feature_props": [
+   {
+    "step": "BF",
+    "recipe": "base_flange",
+    "object": "FlangeFeature",
+    "name": "BaseFlange1",
+    "health": 0,
+    "message": "",
+    "props": {
+     "bendRadiusOverride": "API_ERR: 3 : Base flanges do not support sheet metal rule overrides",
+     "bendReliefOverride": "API_ERR: 3 : Base flanges do not support sheet metal rule overrides",
+     "definition": {
+      "type": "BaseFlangeFeatureDefinition",
+      "props": {
+       "orientation": 0,
+       "profiles": {
+        "type": "API_ERR: 'ProfileVector' object has no attribute 'objectType'",
+        "name": null
+       }
+      }
+     },
+     "definitionType": 2,
+     "isParametric": true,
+     "isSuppressed": false,
+     "name": "BaseFlange1",
+     "threeBendCornerOverride": "API_ERR: 3 : Base flanges do not support sheet metal rule overrides",
+     "twoBendCornerOverride": "API_ERR: 3 : Base flanges do not support sheet metal rule overrides"
+    }
+   },
+   {
+    "step": "CF",
+    "recipe": "contour_flange",
+    "object": "FlangeFeature",
+    "name": "ContourFlange2",
+    "health": 0,
+    "message": "",
+    "props": {
+     "bendRadiusOverride": {
+      "type": "BendRadiusOverride",
+      "props": {
+       "bendRadius": null,
+       "bendRadiusValue": null,
+       "isOverridden": false,
+       "isTemporary": false
+      }
+     },
+     "bendReliefOverride": "API_ERR: 3 : Contour flanges only support bendRadiusOverride",
+     "definition": {
+      "type": "ContourFlangeFeatureDefinition",
+      "props": {
+       "direction": 0,
+       "distance": {
+        "type": "ModelParameter",
+        "name": "d2",
+        "expression": "25 mm",
+        "value": 2.5,
+        "unit": "mm"
+       },
+       "distanceTwo": null,
+       "orientation": 0,
+       "profiles": {
+        "type": "API_ERR: 'ProfileVector' object has no attribute 'objectType'",
+        "name": null
+       }
+      }
+     },
+     "definitionType": 3,
+     "isParametric": true,
+     "isSuppressed": false,
+     "name": "ContourFlange2",
+     "threeBendCornerOverride": "API_ERR: 3 : Contour flanges only support bendRadiusOverride",
+     "twoBendCornerOverride": "API_ERR: 3 : Contour flanges only support bendRadiusOverride"
+    }
+   }
+  ],
+  "cyl_faces": [
+   {
+    "body": "Body2",
+    "axis_origin_mm": [
+     125.0,
+     0.0,
+     5.0
+    ],
+    "axis": [
+     -0.0,
+     1.0,
+     0.0
+    ],
+    "radius_mm": 2.5
+   },
+   {
+    "body": "Body2",
+    "axis_origin_mm": [
+     125.0,
+     0.0,
+     5.0
+    ],
+    "axis": [
+     -0.0,
+     1.0,
+     0.0
+    ],
+    "radius_mm": 5.0
+   }
+  ],
+  "sheet_metal": {
+   "isSheetMetal": [
+    [
+     "Body1",
+     true
+    ],
+    [
+     "Body2",
+     true
+    ]
+   ],
+   "rule": "Steel (mm)",
+   "thickness": {
+    "type": "SheetMetalRuleValue",
+    "name": null
+   },
+   "kFactor": 0.44,
+   "bendRadius": {
+    "type": "SheetMetalRuleValue",
+    "name": null
+   },
+   "reliefShape": 0,
+   "reliefWidth": {
+    "type": "SheetMetalRuleValue",
+    "name": null
+   },
+   "reliefDepth": {
+    "type": "SheetMetalRuleValue",
+    "name": null
+   },
+   "twoBendReliefShape": 3,
+   "twoBendReliefSize": {
+    "type": "SheetMetalRuleValue",
+    "name": null
+   },
+   "threeBendReliefShape": 3,
+   "flatPattern": false
+  },
+  "canvases": [],
+  "decals": [],
+  "analyses": []
+ },
+ "notes": [],
+ "api_required_defaults": [],
+ "expect": null,
+ "expect_mismatch": [],
+ "export_ok": true,
+ "file": "pilot_sheet_flanges.f3d",
+ "status": "built",
+ "secs": 0.4
+}
